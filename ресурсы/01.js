@@ -1,0 +1,1 @@
+try{window.ngPremiumInitialMotion=localStorage.getItem("novogodnie-motion")}catch{}
